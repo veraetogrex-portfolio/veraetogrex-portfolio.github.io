@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add a stop and the route grows through it | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Flowers on the way to dinner, and still on time for the table."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:var(--ink)"><div><h1>Add a Stop</h1><p class="lead">Flowers on the way to dinner, and still on time for the table.</p></div></div>
+<div class="hero"><video src="../media/add-stop.mp4" poster="../media/add-stop.webp" muted loop playsinline autoplay aria-label="Add a Stop in motion"></video></div>
+<div class="cols" style="--app:var(--ink)"><div class="intro"><p class="lead" style="margin:0">A maps directions screen: Flowers shows florists along the route with the detour, Add stop grows the route through the shop as stop 1 and recounts the arrival for you and your friends. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/add-stop/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/add-stop">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/add-stop/mockup/add-stop.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Add a Stop component from github.com/veraetogrex-portfolio/add-stop to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css, assets/.
+1. Copy the markup that starts at &lt;section class=&quot;vm&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. Load script.js with a plain script tag after the markup. It finds its elements by id, so use one instance per page.
+It is a fixed 1440×900 panel. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/add-stop/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

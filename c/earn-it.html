@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Runaway Ship button in HTML, CSS &amp; JS · veraetogrex_portfolio</title><meta name="description" content="The Ship button runs away until you&#x27;ve earned it."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:var(--ink)"><div><h1>Earn It</h1><p class="lead">The Ship button runs away until you&#x27;ve earned it.</p></div></div>
+<div class="hero"><video src="../media/earn-it.mp4" poster="../media/earn-it.webp" muted loop playsinline autoplay aria-label="Earn It in motion"></video></div>
+<div class="cols" style="--app:var(--ink)"><div class="intro"><p class="lead" style="margin:0">Release modal where the Ship button runs from the pointer until both fields are filled. Keyboard always works. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/earn-it/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/earn-it">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/earn-it/mockup/earn-it.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Earn It component from github.com/veraetogrex-portfolio/earn-it to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+1. Copy the markup that starts at &lt;section class=&quot;ei&quot; id=&quot;release&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. style.css also styles the demo page itself. In your copy, move the :root variables onto #release, together with the colour and font the body rule sets; replace the * rule with :where(#release, #release *) { box-sizing: border-box; } because the component is sized with it; drop the body rule so my page keeps its own. Keep every other rule as it is.
+3. Load script.js after the markup with &lt;script type=&quot;module&quot;&gt;. It finds its elements by id, so use one instance per page. As a plain script its top-level names (modal, fields, title, hint, hintTx, dots…) would become page globals; as a module they stay inside it.
+Live demo: https://veraetogrex-portfolio.github.io/earn-it/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lamp login form in HTML, CSS &amp; JS · veraetogrex_portfolio</title><meta name="description" content="Pull the cord. The login appears."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:var(--ink)"><div><h1>Beacon Login</h1><p class="lead">Pull the cord. The login appears.</p></div></div>
+<div class="hero"><video src="../media/beacon-login.mp4" poster="../media/beacon-login.webp" muted loop playsinline autoplay aria-label="Beacon Login in motion"></video></div>
+<div class="cols" style="--app:var(--ink)"><div class="intro"><p class="lead" style="margin:0">Sign-in form that lives in the dark until you pull the beacon&#x27;s cord and its light cone reveals it. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/beacon-login/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/beacon-login">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/beacon-login/mockup/beacon-login.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Beacon Login component from github.com/veraetogrex-portfolio/beacon-login to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+1. Copy the markup that starts at &lt;main class=&quot;bl&quot; id=&quot;beacon&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. style.css also styles the demo page itself. In your copy, move the :root variables onto #beacon, together with the colour and font the body rule sets; replace the * rule with :where(#beacon, #beacon *) { box-sizing: border-box; } because the component is sized with it; drop the body rule so my page keeps its own; scope the bare element rules (button, input) as :where(#beacon) button and so on, so they keep their weight but stay inside the component. Keep every other rule as it is.
+3. Load script.js after the markup with &lt;script type=&quot;module&quot;&gt;. It finds its elements by id, so use one instance per page. As a plain script its top-level names (app, card, cone, dust, cord, crystal…) would become page globals; as a module they stay inside it.
+It is a fixed 1160×760 panel that shrinks in steps with the window width. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/beacon-login/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

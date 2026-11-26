@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2FA code input that stamps a seal | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Six digits. One seal."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:var(--ink)"><div><h1>Stack Seal</h1><p class="lead">Six digits. One seal.</p></div></div>
+<div class="hero"><video src="../media/stack-seal.mp4" poster="../media/stack-seal.webp" muted loop playsinline autoplay aria-label="Stack Seal in motion"></video></div>
+<div class="cols" style="--app:var(--ink)"><div class="intro"><p class="lead" style="margin:0">Six-digit confirmation code where the cells stack into one seal, then the deploy ships. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/stack-seal/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/stack-seal">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/stack-seal/mockup/stack-seal.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Stack Seal component from github.com/veraetogrex-portfolio/stack-seal to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+Its class names are generic (.deploy, .gate, .gate-glow and the like) and style.css also styles the page itself (*, :root, body), so do not paste its CSS into my stylesheet.
+1. Copy the whole folder into my public files, keeping its layout, so index.html still finds every file it loads.
+2. Show it with an iframe pointing at that index.html, full width, with the height the demo needs on my page.
+3. Only if I ask for it inline: copy the markup from &lt;div class=&quot;flood&quot;&gt;, prefix every selector in style.css with .flood and drop the :root, html, body and * rules, then load the scripts in the order index.html does.
+Live demo: https://veraetogrex-portfolio.github.io/stack-seal/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freeze a bank card with frost | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Left your card at lunch? Freeze it in one tap."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:oklch(0.78 0.16 155)"><div><h1>Freeze Card</h1><p class="lead">Left your card at lunch? Freeze it in one tap.</p></div></div>
+<div class="hero"><video src="../media/freeze-card.mp4" poster="../media/freeze-card.webp" muted loop playsinline autoplay aria-label="Freeze Card in motion"></video></div>
+<div class="cols" style="--app:oklch(0.78 0.16 155)"><div class="intro"><p class="lead" style="margin:0">A bank card you freeze in one press: frost grows over it from the button and payments pause. Vanilla HTML/CSS/JS and canvas, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/freeze-card/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/freeze-card">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/freeze-card/mockup/freeze-card.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Freeze Card component from github.com/veraetogrex-portfolio/freeze-card to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+1. Copy the markup that starts at &lt;section class=&quot;fc&quot; id=&quot;freeze&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. Load script.js after the markup with &lt;script type=&quot;module&quot;&gt;. It finds its elements by id, so use one instance per page. As a plain script its top-level names (GROW, HAZE, root, card, btn, label…) would become page globals and status would hide window.status; as a module they stay inside it.
+It is a fixed 1360×800 panel that shrinks in steps with the window width. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/freeze-card/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

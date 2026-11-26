@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sleep schedule dial with a sunrise alarm | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Drag the sun. Turn the alarm on. Dawn."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:var(--ink)"><div><h1>Sleep &amp; Alarm</h1><p class="lead">Drag the sun. Turn the alarm on. Dawn.</p></div></div>
+<div class="hero"><video src="../media/sleep-alarm.mp4" poster="../media/sleep-alarm.webp" muted loop playsinline autoplay aria-label="Sleep &amp; Alarm in motion"></video></div>
+<div class="cols" style="--app:var(--ink)"><div class="intro"><p class="lead" style="margin:0">Night dial: drag the sun to set your wake-up time, the week follows; turn the alarm on and dawn spreads across the sky. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/sleep-alarm/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/sleep-alarm">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/sleep-alarm/mockup/sleep-alarm.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Sleep &amp; Alarm component from github.com/veraetogrex-portfolio/sleep-alarm to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+1. Copy the markup that starts at &lt;section class=&quot;sa&quot; id=&quot;sleep&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. style.css also styles the demo page itself. In your copy, move the :root variables onto #sleep, together with the colour and font the body rule sets; replace the * rule with :where(#sleep, #sleep *) { box-sizing: border-box; } because the component is sized with it; drop the body rule so my page keeps its own; scope the bare element rules (p, h1, h2, ol, button) as :where(#sleep) p and so on, so they keep their weight but stay inside the component. Keep every other rule as it is.
+3. Load script.js after the markup with &lt;script type=&quot;module&quot;&gt;. It finds its elements by id, so use one instance per page. As a plain script its top-level names (root, sky, dial, arc, warm, bedH…) would become page globals; as a module they stay inside it.
+It is a fixed 1360×800 panel that shrinks in steps with the window width. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/sleep-alarm/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

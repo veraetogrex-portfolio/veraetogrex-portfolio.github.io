@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fit a photo on the print without cutting the ears | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Printing a square photo on a 10×15? The ears go first."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:oklch(0.76 0.16 55)"><div><h1>Fit to Print</h1><p class="lead">Printing a square photo on a 10×15? The ears go first.</p></div></div>
+<div class="hero"><video src="../media/fit-to-print.mp4" poster="../media/fit-to-print.webp" muted loop playsinline autoplay aria-label="Fit to Print in motion"></video></div>
+<div class="cols" style="--app:oklch(0.76 0.16 55)"><div class="intro"><p class="lead" style="margin:0">A photo print screen: Fill the paper shows what gets cut past the sheet, Whole photo fits the square photo with white borders, then it goes into the order. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/fit-to-print/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/fit-to-print">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/fit-to-print/mockup/fit-to-print.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Fit to Print component from github.com/veraetogrex-portfolio/fit-to-print to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css, assets/.
+1. Copy the markup that starts at &lt;section class=&quot;vp&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. Load script.js with a plain script tag after the markup. It finds its elements by id, so use one instance per page.
+It is a fixed 1440×900 panel. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/fit-to-print/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>

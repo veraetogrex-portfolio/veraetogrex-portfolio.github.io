@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hold-to-tip button that splits on release | HTML CSS JS · veraetogrex_portfolio</title><meta name="description" content="Hold the key to tip. Let go, and it splits in two."><link rel="stylesheet" href="site.css"></head>
+<body><div class="wrap"><a class="back" href="../index.html">All components</a>
+<div class="top" style="--app:oklch(0.78 0.16 155)"><div><h1>Hold to Tip</h1><p class="lead">Hold the key to tip. Let go, and it splits in two.</p></div></div>
+<div class="hero"><video src="../media/hold-tip.mp4" poster="../media/hold-tip.webp" muted loop playsinline autoplay aria-label="Hold to Tip in motion"></video></div>
+<div class="cols" style="--app:oklch(0.78 0.16 155)"><div class="intro"><p class="lead" style="margin:0">A ride receipt with one wide key: hold it and the tip counts up, let go and it splits into the locked tip and Confirm. Vanilla HTML/CSS/JS, zero dependencies.</p>
+<div class="actions"><a class="btn main" href="https://veraetogrex-portfolio.github.io/hold-tip/">Try the live demo</a><a class="btn" href="https://github.com/veraetogrex-portfolio/hold-tip">Code on GitHub</a><a class="btn" href="https://veraetogrex-portfolio.github.io/hold-tip/mockup/hold-tip.html">Full screen</a></div></div>
+
+<aside><h3>Hand it to your agent</h3><p>Where the files go and what to leave out, so it lands in your app without breaking your page.</p>
+<pre id="prompt">Add the Hold to Tip component from github.com/veraetogrex-portfolio/hold-tip to my app.
+It is plain HTML, CSS and JS with no build step; the repository holds index.html, script.js, style.css.
+1. Copy the markup that starts at &lt;section class=&quot;ht&quot; id=&quot;tip&quot;&gt; in index.html into the page where it belongs, as a block of its own, not inside a paragraph.
+2. style.css also styles the demo page itself. In your copy, move the :root variables onto #tip, together with the colour and font the body rule sets; replace the * rule with :where(#tip, #tip *) { box-sizing: border-box; } because the component is sized with it; drop the body rule so my page keeps its own; scope the bare element rules (p, h1, ul, dl, dd, button) as :where(#tip) p and so on, so they keep their weight but stay inside the component. Keep every other rule as it is.
+3. Load script.js after the markup with &lt;script type=&quot;module&quot;&gt;. It finds its elements by id, so use one instance per page. As a plain script its top-level names (MAX, MIN, FARE, W, root, key…) would become page globals and confirm would hide window.confirm; as a module they stay inside it.
+It is a fixed 1360×800 panel that shrinks in steps with the window width. Give it the full width of my content column. At a phone width it can overflow the column or its text gets too small to read; tell me what you see there instead of changing its sizes.
+Live demo: https://veraetogrex-portfolio.github.io/hold-tip/
+When you are done, open the page at a desktop and a phone width and click through the component once, then tell me which element it follows and show me a screenshot at both widths. Keep its timing and colours; if they need to differ, tell me instead of editing the effects.</pre><div class="actions"><button class="btn" type="button" id="copy">Copy prompt</button></div></aside></div>
+<div class="toast" id="toast" role="status">Prompt copied</div>
+<script>document.getElementById('copy').onclick=async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);t.textContent='Prompt copied'}catch(e){t.textContent='Select the text and copy it'}t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('.hero video').removeAttribute('autoplay');</script></div></body></html>
